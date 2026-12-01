@@ -1,0 +1,15 @@
+{
+  "name": "codex-lb-usage",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "openchamber": {
+    "apiVersion": 1,
+    "engines": { "openchamber": ">=2.8.2" },
+    "contributes": {
+      "panel": { "id": "codex-lb-usage", "name": "Codex LB", "icon": "gauge" },
+      "service": { "entry": "service.js", "runtime": "host", "provides": ["quota"] },
+      "quota": { "providers": ["codex-lb"] }
+    }
+  }
+}
